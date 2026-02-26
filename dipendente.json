@@ -1,0 +1,9 @@
+{
+  "nome": "Luca",
+  "cognome": "Ferrari",
+  "email": "luca.ferrari@industriatech.it",
+  "ruolo": "Full Stack Developer",
+  "stipendio": 3300.00,
+  "dataAssunzione": "2024-02-01",
+  "repartoId": 1
+}
